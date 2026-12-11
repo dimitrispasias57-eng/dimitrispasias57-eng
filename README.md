@@ -16,6 +16,8 @@ I built a local assistant for electrical-energy and cooling calculations. If a u
 
 [Try the deterministic Copilot](https://dimitrispasias57-eng.github.io/EngineeringPortfolio/copilot.html) · [Inspect the source](https://github.com/dimitrispasias57-eng/EngineeringAICopilot)
 
+The revised Copilot passed 65 of 70 separately frozen requests, including 33 of 36 supported calculations. [Evaluation and remaining misses](https://github.com/dimitrispasias57-eng/EngineeringAICopilot/blob/main/evaluation_2026_12/RESULTS.md)
+
 ## Engineering AI Hub
 
-Run engineering calculations from one workbench. On 30 fresh requests, deterministic routing and downstream execution returned the expected application and status 29 times, compared with 14 for the optional local model. [Try the Hub](https://dimitrispasias57-eng.github.io/EngineeringPortfolio/hub.html) · [Inspect the evaluation](https://github.com/dimitrispasias57-eng/EngineeringAIHub/blob/main/evaluations/public_results.json)
+Run engineering calculations from one workbench. With the revised Copilot, deterministic routing and execution passed all 30 earlier integration cases, up from 29. The optional local model path passed 14. [Try the Hub](https://dimitrispasias57-eng.github.io/EngineeringPortfolio/hub.html) · [Inspect the evaluation](https://github.com/dimitrispasias57-eng/EngineeringAIHub/blob/main/evaluations/career_results.json)
